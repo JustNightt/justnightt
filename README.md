@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Fabric Client Mods</h4>
+      <h4>Fabric  Mods</h4>
       <p>Minecraft 1.21.11 Java Fabric modifications including ReSpawn Client, Night Client, and a vector-rendered HUD seed finder.</p>
       <p><code>Java 25</code> <code>Fabric</code> <code>NanoVG</code> <code>OpenGL</code></p>
     </td>
@@ -46,7 +46,7 @@
   <tr>
     <td colspan="2" valign="top">
       <h4>Client Web Engineering</h4>
-      <p>Custom-built websites, SEO, and Cloudflare DNS/email routing for local businesses, including <a href="https://juegabonitotraining.com">Juega Bonito</a> and High Quality Plumbing Services.</p>
+      <p>Custom-built websites, SEO, and Cloudflare DNS/email routing for local businesses, including <a href="https://juegabonitotraining.com">Juega Bonito</a></p>
       <p><code>React</code> <code>Vite</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Cloudflare</code> <code>Vercel</code></p>
     </td>
   </tr>
